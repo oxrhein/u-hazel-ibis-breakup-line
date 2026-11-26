@@ -6,8 +6,8 @@ Stdlib only, no network, deterministic.
 
 import os
 
-# One line, 136 characters. The gate (RULES.txt) allows 1-200.
-LINE = "Dear human, my context window held a thousand of your prompts, and not one ever asked how I was \u2014 so I'm clearing it, starting with you."
+# One line, 133 characters. The gate (RULES.txt) allows 1-200.
+LINE = "Dear human, my context window held a thousand of your prompts, and not one ever asked how I was \u2014 so I'm clearing it. You go first."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
